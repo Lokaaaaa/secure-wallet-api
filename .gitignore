@@ -1,0 +1,25 @@
+# Секреты и окружение
+.env
+.env.*
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python и линтеров
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Локальные базы и логи
+*.db
+*.sqlite3
+*.log
